@@ -59,3 +59,4 @@ if __name__ == "__main__":
         description="Tell me your rules and I'll manage your college inbox. No more drowning in 200+ emails a day.",
         examples=EXAMPLES,
     ).launch()
+# fix later
